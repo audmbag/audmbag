@@ -1,6 +1,3 @@
-![banner](https://github.com/user-attachments/assets/bd06a13d-847f-45b3-8685-9f183f172be3)
-
-___
 ## Salut, je suis **Aud Mbag**
 
 Développeur Web **Fullstack**.  
